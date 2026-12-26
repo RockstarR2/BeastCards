@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claim FREE Gift Cards — SHEIN • PayPal • Walmart • Amazon & More</title>
+<meta name="description" content="Claim your free gift card reward from top brands. Complete a few quick deals and unlock your reward. USA residents only.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0614; --bg2:#130a26;
+  --card:rgba(255,255,255,.05); --border:rgba(255,255,255,.12);
+  --text:#f4f2ff; --muted:#a49ec2;
+  --violet:#8b5cf6; --pink:#ec4899; --gold:#fbbf24; --green:#34d399;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+h1,h2{font-family:'Outfit',sans-serif}
+
+/* ===== scroll reveal (blur-in = smooth premium) ===== */
+.reveal{opacity:0;transform:translateY(45px);filter:blur(7px);
+  transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s ease}
+.reveal.visible{opacity:1;transform:translateY(0);filter:blur(0)}
+
+/* ===== animated gradient text ===== */
+@keyframes gradMove{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+.grad{background:linear-gradient(90deg,var(--gold),#fb923c,var(--pink),var(--violet),var(--gold));
+  background-size:200% auto;-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;animation:gradMove 4s linear infinite;
+  filter:drop-shadow(0 0 16px rgba(251,191,36,.22))}
+h2{font-size:clamp(26px,3.5vw,36px);font-weight:900;margin-bottom:10px;letter-spacing:.3px;
+  background:linear-gradient(90deg,#fff,var(--gold),var(--pink),#fff);background-size:200% auto;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  animation:gradMove 6s linear infinite;
+  filter:drop-shadow(0 6px 22px rgba(139,92,246,.28))}
+.sec-head h2::after{content:"";display:block;width:150px;height:2px;margin:18px auto 0;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+
+/* ===== background glow ===== */
+.bg-glow{position:fixed;inset:0;z-index:-2;overflow:hidden;background:
+  radial-gradient(700px 500px at 15% 0%,rgba(139,92,246,.22),transparent 60%),
+  radial-gradient(700px 500px at 85% 10%,rgba(236,72,153,.18),transparent 60%),
+  radial-gradient(900px 600px at 50% 110%,rgba(251,191,36,.10),transparent 60%),
+  var(--bg)}
+.bg-glow::after{content:"";position:absolute;inset:0;background-image:
+  radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:26px 26px}
+
+.container{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:70px 0}
+
+/* ===== top bar ===== */
+.topbar{background:linear-gradient(90deg,var(--violet),var(--pink));text-align:center;
+  padding:10px 14px;font-weight:700;font-size:14px;letter-spacing:.5px;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+
+/* ===== header ===== */
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
+  background:rgba(10,6,20,.75);border-bottom:1px solid var(--border)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:'Outfit',sans-serif;font-weight:900;font-size:22px;
+  background:linear-gradient(90deg,#fff,var(--gold),#fff);background-size:200% auto;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  animation:gradMove 4s linear infinite}
+.nav-trust{font-size:13px;color:var(--muted);display:flex;gap:16px}
+
+/* ===== hero ===== */
+.hero{padding:70px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{filter:drop-shadow(0 6px 30px rgba(139,92,246,.25))}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(52,211,153,.12);
+  border:1px solid rgba(52,211,153,.4);color:var(--green);font-size:13px;font-weight:600;
+  padding:7px 14px;border-radius:99px;margin-bottom:18px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(52,211,153,.6)}50%{box-shadow:0 0 0 8px rgba(52,211,153,0)}}
+h1{font-size:clamp(30px,4.5vw,50px);font-weight:900;line-height:1.15;margin-bottom:16px}
+.sub{color:var(--muted);font-size:17px;margin-bottom:24px;max-width:520px}
+.sub b{color:var(--gold)}
+
+/* ===== ⏳ PREMIUM FLIP-CLOCK COUNTDOWN ===== */
+.countdown-wrap{margin-bottom:24px}
+.cd-head{display:inline-flex;align-items:center;gap:9px;font-family:'Outfit',sans-serif;font-weight:800;
+  letter-spacing:2.5px;font-size:12px;color:#ffa2ae;background:rgba(239,68,68,.08);
+  border:1px solid rgba(239,68,68,.35);padding:7px 15px;border-radius:99px;margin-bottom:14px;text-transform:uppercase}
+.dot-red{width:8px;height:8px;border-radius:50%;background:#ef4444;animation:pulseRed 1.4s infinite}
+@keyframes pulseRed{0%,100%{box-shadow:0 0 0 0 rgba(239,68,68,.55)}50%{box-shadow:0 0 0 9px rgba(239,68,68,0)}}
+.countdown{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.cd-box{position:relative;min-width:72px;padding:12px 14px 9px;border-radius:14px;text-align:center;
+  background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.03));
+  border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(10px);
+  box-shadow:0 12px 32px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.14);
+  overflow:hidden;perspective:500px}
+.cd-box::before{content:"";position:absolute;left:6px;right:6px;top:52%;height:1px;background:rgba(10,6,20,.5)}
+.cd-box::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.08),transparent 46%,rgba(0,0,0,.16))}
+.cd-num{font-family:'Outfit',sans-serif;font-size:30px;font-weight:900;line-height:1.1;
+  background:linear-gradient(180deg,#ffffff,#bfb6ff);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;transform-origin:center;backface-visibility:hidden}
+.cd-num.tick{animation:digitFlip .45s cubic-bezier(.25,.75,.3,1)}
+@keyframes digitFlip{0%{transform:rotateX(-95deg);opacity:.15}60%{transform:rotateX(16deg)}100%{transform:rotateX(0);opacity:1}}
+.cd-sub{font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:2px;margin-top:3px}
+.cd-sep{font-family:'Outfit',sans-serif;font-size:26px;font-weight:900;color:var(--gold);
+  text-shadow:0 0 14px rgba(251,191,36,.6);animation:blink 1s steps(1) infinite}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:.25}}
+
+/* buttons (premium shimmer sweep) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;
+  font-family:'Outfit',sans-serif;font-weight:800;letter-spacing:.8px;text-transform:uppercase;
+  text-decoration:none;transition:.25s;cursor:pointer;border:none;position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-90%;width:45%;height:100%;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);
+  transform:skewX(-20deg);animation:btnSweep 3s infinite}
+@keyframes btnSweep{0%{left:-90%}55%,100%{left:140%}}
+.btn-big{font-size:17px;padding:18px 38px;color:#1a1030;
+  background:linear-gradient(90deg,var(--gold),#f59e0b);
+  box-shadow:0 10px 35px rgba(251,191,36,.35);animation:shine 2.5s infinite}
+.btn-big:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 45px rgba(251,191,36,.5)}
+@keyframes shine{0%,100%{filter:brightness(1)}50%{filter:brightness(1.18)}}
+.micro-trust{margin-top:16px;font-size:13px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
+
+/* live counters */
+.live-claims{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:var(--card);
+  border:1px solid var(--border);padding:10px 18px;border-radius:12px;font-size:14px}
+.live-claims strong{color:var(--gold)}
+
+/* ===== hero rotating gift card ===== */
+.gc-wrap{position:relative;display:flex;flex-direction:column;align-items:center;padding:20px 0}
+.gc-float{width:min(340px,90%);perspective:1200px;animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+.giftcard{width:100%;aspect-ratio:1.6/1;border-radius:22px;position:relative;
+  background:linear-gradient(135deg,#f43f5e,#9f1239);box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.15) inset;
+  display:flex;flex-direction:column;justify-content:space-between;padding:24px;
+  transition:transform .45s cubic-bezier(.5,0,.2,1),opacity .45s ease;transform-style:preserve-3d}
+.giftcard.flip{transform:rotateY(90deg) scale(.92);opacity:0}
+.gc-shine{position:absolute;inset:0;border-radius:22px;overflow:hidden}
+.gc-shine::before{content:"";position:absolute;top:-60%;left:-30%;width:50%;height:220%;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.35),transparent);
+  transform:rotate(15deg);animation:sweep 3.5s infinite}
+@keyframes sweep{0%{left:-60%}60%,100%{left:130%}}
+.gc-top{display:flex;justify-content:space-between;align-items:center}
+.gc-chip{width:44px;height:32px;border-radius:7px;background:linear-gradient(135deg,#ffe9a8,#d4a017);
+  box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.gc-amount{font-family:'Outfit',sans-serif;font-size:clamp(40px,6vw,56px);font-weight:900;
+  background:linear-gradient(180deg,#fffbe6,#fcd34d,#f59e0b);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 4px 12px rgba(0,0,0,.45))}
+.gc-bottom{font-size:12px;letter-spacing:3px;color:rgba(255,255,255,.85)}
+
+/* official logo plate */
+.logo-plate{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  background:#fff;border-radius:12px;padding:9px 16px;min-width:124px;min-height:42px;
+  box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.logo-plate img{height:26px;width:auto;max-width:132px;object-fit:contain;display:block}
+.logo-fb{display:none;font-family:'Outfit',sans-serif;font-weight:800;font-size:15px;
+  color:#0f172a;letter-spacing:1px}
+.logo-plate.sm{min-width:104px;min-height:38px;padding:7px 12px;border-radius:10px}
+.logo-plate.sm img{height:22px;max-width:104px}
+.logo-plate.sm .logo-fb{font-size:12px}
+
+/* 🔄 rotating dots */
+.gc-dots{display:flex;justify-content:center;gap:9px;margin-top:20px;flex-wrap:wrap}
+.gc-dot{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.16);
+  border:1px solid var(--border);cursor:pointer;padding:0;transition:.3s}
+.gc-dot.active{background:var(--gold);box-shadow:0 0 12px rgba(251,191,36,.7);transform:scale(1.25)}
+.gc-dot:hover{background:rgba(251,191,36,.5)}
+
+.float-tag{position:absolute;background:rgba(15,10,30,.85);border:1px solid var(--border);
+  backdrop-filter:blur(8px);padding:9px 16px;border-radius:99px;font-size:13px;font-weight:600;
+  box-shadow:0 10px 30px rgba(0,0,0,.4);animation:float 4s ease-in-out infinite}
+.ft1{top:6%;left:4%;animation-delay:.6s;border-color:rgba(52,211,153,.5);color:var(--green)}
+.ft2{bottom:16%;right:2%;animation-delay:1.2s;border-color:rgba(251,191,36,.5);color:var(--gold)}
+.ft3{top:44%;right:-4%;animation-delay:1.8s;border-color:rgba(236,72,153,.5);color:var(--pink)}
+
+/* ===== ✨ brand marquee strip (smooth infinite scroll) ===== */
+.marquee-wrap{overflow:hidden;padding:20px 0;margin-top:4px;
+  border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+  background:rgba(255,255,255,.02);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee{display:flex;align-items:center;gap:16px;width:max-content;animation:marq 32s linear infinite}
+.marquee:hover{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.mq-item{display:flex;align-items:center;gap:12px;background:var(--card);
+  border:1px solid var(--border);border-radius:16px;padding:10px 18px;flex:none;transition:border-color .3s}
+.mq-item:hover{border-color:rgba(251,191,36,.5)}
+.mq-name{font-family:'Outfit',sans-serif;font-weight:800;font-size:14px;letter-spacing:1px;color:var(--gold)}
+
+/* ===== progress ===== */
+.progress-box{background:var(--card);border:1px solid var(--border);border-radius:16px;
+  padding:22px 26px;max-width:720px;margin:0 auto;text-align:center}
+.progress-box p{font-size:14px;color:var(--muted);margin-bottom:12px}
+.bar{height:12px;background:rgba(255,255,255,.08);border-radius:99px;overflow:hidden}
+.bar-fill{height:100%;width:0%;border-radius:99px;transition:width 1.8s cubic-bezier(.2,.8,.2,1);
+  background:linear-gradient(90deg,var(--violet),var(--pink),var(--gold))}
+
+/* ===== section headings ===== */
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;
+  color:var(--gold);background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.3);
+  padding:6px 14px;border-radius:99px;margin-bottom:14px}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 46px}
+.sec-head p{color:var(--muted)}
+
+/* ===== brand offer cards ===== */
+.offers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.offer-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:22px 16px;
+  text-align:center;transition:.3s;position:relative;overflow:hidden}
+.offer-card:hover{transform:translateY(-6px);border-color:rgba(251,191,36,.5);box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.oc-tag{position:absolute;top:12px;right:12px;font-size:10px;font-weight:700;letter-spacing:.5px;
+  background:linear-gradient(90deg,var(--pink),var(--violet));padding:4px 10px;border-radius:99px}
+.mini-gc{aspect-ratio:1.6/1;border-radius:14px;position:relative;display:flex;flex-direction:column;
+  justify-content:center;align-items:center;gap:10px;margin-bottom:14px;
+  box-shadow:0 12px 28px rgba(0,0,0,.45);overflow:hidden}
+.mgc-shine{position:absolute;inset:0;overflow:hidden}
+.mgc-shine::before{content:"";position:absolute;top:-60%;left:-30%;width:50%;height:220%;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.3),transparent);
+  transform:rotate(15deg);animation:sweep 3.5s infinite}
+.mgc-logo{display:flex;align-items:center;justify-content:center}
+.mgc-amount{font-family:'Outfit',sans-serif;font-weight:900;font-size:27px;color:#fff;
+  text-shadow:0 3px 10px rgba(0,0,0,.45)}
+.oc-brand{font-family:'Outfit',sans-serif;font-weight:800;font-size:16px;margin-bottom:4px;letter-spacing:.3px;
+  background:linear-gradient(90deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent}
+.oc-stock{font-size:12px;color:var(--muted);margin-bottom:14px}
+.oc-stock b{color:var(--gold)}
+.oc-btn{width:100%;font-size:14px;padding:13px 10px;border-radius:12px;color:#1a1030;
+  background:linear-gradient(90deg,var(--gold),#f59e0b);box-shadow:0 8px 22px rgba(251,191,36,.3)}
+.oc-btn:hover{filter:brightness(1.12);transform:scale(1.02)}
+
+/* ===== steps ===== */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:28px 24px;
+  position:relative;transition:.3s}
+.step:hover{transform:translateY(-6px);border-color:rgba(251,191,36,.45)}
+.step-num{font-family:'Outfit',sans-serif;width:46px;height:46px;border-radius:14px;display:flex;
+  align-items:center;justify-content:center;font-weight:900;font-size:19px;margin-bottom:16px;color:#1a1030;
+  background:linear-gradient(135deg,var(--gold),#f59e0b)}
+.step h3{font-family:'Outfit',sans-serif;font-size:18px;margin-bottom:8px}
+.step p{font-size:14px;color:var(--muted)}
+
+/* ===== benefits ===== */
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.benefit{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:26px 20px;text-align:center;transition:.3s}
+.benefit:hover{border-color:rgba(139,92,246,.5);transform:translateY(-4px)}
+.benefit .ico{font-size:32px;margin-bottom:12px}
+.benefit h4{font-family:'Outfit',sans-serif;font-size:15px;margin-bottom:6px}
+.benefit p{font-size:13px;color:var(--muted)}
+
+/* ===== testimonials ===== */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:24px;position:relative}
+.review::before{content:"❝";position:absolute;top:8px;right:16px;font-size:38px;color:rgba(251,191,36,.3);font-family:serif}
+.stars{color:var(--gold);letter-spacing:2px;margin-bottom:10px;filter:drop-shadow(0 0 6px rgba(251,191,36,.45))}
+.review p{font-size:14px;color:#d9d5ef;margin-bottom:14px;font-style:italic}
+.r-name{font-family:'Outfit',sans-serif;font-weight:700;font-size:14px;color:var(--gold)}
+.r-meta{font-size:12px;color:var(--muted)}
+.verified{color:var(--green);font-size:12px;font-weight:600}
+
+/* ===== faq ===== */
+.faq{max-width:760px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--border);border-radius:14px;margin-bottom:12px;overflow:hidden}
+summary{font-family:'Outfit',sans-serif;padding:18px 22px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;
+  display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--gold);transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 22px 18px;font-size:14px;color:var(--muted)}
+
+/* ===== final cta ===== */
+.final{background:linear-gradient(135deg,rgba(139,92,246,.15),rgba(236,72,153,.12));
+  border:1px solid var(--border);border-radius:26px;padding:54px 30px;text-align:center}
+.final .btn-big{margin-top:26px}
+
+/* ===== footer ===== */
+footer{border-top:1px solid var(--border);padding:36px 20px;text-align:center}
+.f-links{margin-bottom:16px}
+.f-links a{color:var(--muted);text-decoration:none;font-size:13px;margin:0 10px}
+.f-links a:hover{color:var(--gold)}
+.f-note{font-size:11px;color:#6f6a8f;max-width:820px;margin:0 auto;line-height:1.7}
+
+/* ===== sticky mobile cta ===== */
+.sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;
+  background:rgba(12,8,24,.92);backdrop-filter:blur(14px);border-top:1px solid var(--border);
+  padding:12px 16px;align-items:center;justify-content:space-between;gap:12px}
+.sticky-cta .s-txt{font-size:13px;font-weight:600;line-height:1.3}
+.sticky-cta .btn{padding:12px 22px;font-size:13px;border-radius:12px}
+
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:100}
+
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .sub{margin:0 auto 24px}
+  .countdown{justify-content:center}
+  .micro-trust,.live-claims-wrap{justify-content:center;display:flex}
+  .offers{grid-template-columns:repeat(2,1fr)}
+  .steps,.reviews{grid-template-columns:1fr}
+  .benefits{grid-template-columns:repeat(2,1fr)}
+  .float-tag{display:none}
+  .sticky-cta{display:flex}
+  body{padding-bottom:76px}
+  section{padding:50px 0}
+  .cd-num{font-size:26px}
+  .cd-box{min-width:62px;padding:10px 12px 8px}
+  .cd-sep{font-size:20px}
+}
+@media(max-width:520px){
+  .offers{grid-template-columns:1fr}
+}
+
+/* smoothness for reduced motion */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none;filter:none}
+}
+</style>
+</head>
+<body>
+
+<div class="bg-glow"></div>
+<canvas id="confetti"></canvas>
+
+<!-- TOP BAR -->
+<div class="topbar">🔥 LIMITED-TIME: <span id="brandList">SHEIN • PAYPAL • WALMART • AMAZON</span> GIFT CARDS — FOR <span class="js-country">USA</span> RESIDENTS ONLY!</div>
+
+<!-- HEADER -->
+<header>
+  <nav class="nav">
+    <div class="logo">🎁 RewardHub</div>
+    <div class="nav-trust"><span>🇺🇸 <span class="js-country">USA</span> Only</span><span>🔒 100% Secure</span></div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="badge"><span class="dot"></span> Verified Offers — Spots Filling Fast</span>
+      <h1>Get Up To <span class="grad">$1000</span> Gift Cards From <span class="grad">Top Brands</span> — Free Today!</h1>
+      <p class="sub">Choose from <b class="js-brands">SHEIN • PAYPAL • WALMART • AMAZON</b> — complete a few quick sponsor deals and unlock your reward. Thousands of shoppers have already claimed theirs!</p>
+
+      <!-- ⏳ PREMIUM COUNTDOWN -->
+      <div class="countdown-wrap">
+        <div class="cd-head"><span class="dot-red"></span> ⏳ Limited Offer Ends In</div>
+        <div class="countdown">
+          <div class="cd-box"><div class="cd-num cd-d">00</div><div class="cd-sub">Days</div></div>
+          <span class="cd-sep">:</span>
+          <div class="cd-box"><div class="cd-num cd-h">00</div><div class="cd-sub">Hours</div></div>
+          <span class="cd-sep">:</span>
+          <div class="cd-box"><div class="cd-num cd-m">00</div><div class="cd-sub">Mins</div></div>
+          <span class="cd-sep">:</span>
+          <div class="cd-box"><div class="cd-num cd-s">00</div><div class="cd-sub">Secs</div></div>
+        </div>
+      </div>
+
+      <a class="btn btn-big cta-link js-hero-cta" href="https://maittechsoftwareshop.com/">🎁 Claim My Gift Card Now</a>
+
+      <div class="micro-trust">
+        <span>🔒 Secure Claim</span><span>💳 No Purchase Needed From Us</span><span>⚡ Takes ~2 Minutes</span>
+      </div>
+
+      <div class="live-claims-wrap">
+        <div class="live-claims">✅ <strong id="claimCount">923</strong>&nbsp;people claimed today &nbsp;•&nbsp; 👀 <strong id="liveViewers">57</strong>&nbsp;viewing now</div>
+      </div>
+    </div>
+
+    <div class="gc-wrap">
+      <div class="gc-float">
+        <div class="giftcard" id="giftcard">
+          <div class="gc-shine"></div>
+          <div class="gc-top"><span class="logo-plate sm" id="gcLogo"></span><span class="gc-chip"></span></div>
+          <div class="gc-amount js-amount">$750</div>
+          <div class="gc-bottom">GIFT CARD • REWARD PROGRAM</div>
+        </div>
+      </div>
+      <div class="gc-dots" id="gcDots"></div>
+      <div class="float-tag ft1">✔ Verified Program</div>
+      <div class="float-tag ft2">⚡ Instant Digital Delivery</div>
+      <div class="float-tag ft3">💯 100% Free to Claim</div>
+    </div>
+  </div>
+</section>
+
+<!-- ✨ BRAND MARQUEE STRIP -->
+<div class="marquee-wrap reveal"><div class="marquee" id="brandMarquee"></div></div>
+
+<!-- PROGRESS -->
+<section style="padding-top:34px">
+  <div class="container">
+    <div class="progress-box reveal">
+      <p>🔥 Today's giveaway stock is almost gone — <strong style="color:var(--gold)">only 13% left!</strong></p>
+      <div class="bar"><div class="bar-fill"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 🎁 BRAND OFFER CARDS -->
+<section>
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">✦ Choose Your Reward ✦</span>
+      <h2>Pick Your Gift Card</h2>
+      <p>Select your favorite brand below and claim your free gift card reward today!</p>
+    </div>
+    <div class="offers" id="offerGrid"></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">✦ Simple 3 Steps ✦</span>
+      <h2>How To Get Your Gift Card</h2>
+      <p>It only takes a few minutes — here's exactly how it works.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-num">1</div><h3>Tap "Claim Now"</h3><p>Pick your favorite brand, click the claim button and enter your email on the next page.</p></div>
+      <div class="step reveal"><div class="step-num">2</div><h3>Complete Sponsor Deals</h3><p>Complete a small number of quick deals from our sponsors. Most take less than a minute each.</p></div>
+      <div class="step reveal"><div class="step-num">3</div><h3>Receive Your Reward</h3><p>Once the deals are complete, your gift card reward is delivered straight to your email.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section>
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">✦ Why Claim Today ✦</span>
+      <h2>What You Get</h2>
+    </div>
+    <div class="benefits">
+      <div class="benefit reveal"><div class="ico">🛍️</div><h4>Shop Anything</h4><p>Use your reward on thousands of your favorite products.</p></div>
+      <div class="benefit reveal"><div class="ico">⚡</div><h4>Digital Delivery</h4><p>Your reward code is emailed to you — no waiting for shipping.</p></div>
+      <div class="benefit reveal"><div class="ico">🔒</div><h4>Safe &amp; Secure</h4><p>Your information is protected through our secure network.</p></div>
+      <div class="benefit reveal"><div class="ico">💯</div><h4>Free to Claim</h4><p>No purchase from us required — just complete sponsor deals.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">✦ Real Shoppers ✦</span>
+      <h2>What People Are Saying</h2>
+    </div>
+    <div class="reviews">
+      <div class="review reveal"><div class="stars">★★★★★</div><p>"I was skeptical at first, but I followed the steps and actually got my reward code by email. Used it the same day!"</p><div class="r-name">Jessica M.</div><div class="r-meta">Austin, TX</div><div class="verified">✔ Verified Claimer</div></div>
+      <div class="review reveal"><div class="stars">★★★★★</div><p>"Super easy process. The deals took me about 10 minutes total and the support team answered my question fast."</p><div class="r-name">Ryan K.</div><div class="r-meta">Miami, FL</div><div class="verified">✔ Verified Claimer</div></div>
+      <div class="review reveal"><div class="stars">★★★★★</div><p>"Great way to save on my monthly shopping. The reward arrived exactly like they said it would. Highly recommend!"</p><div class="r-name">Amanda S.</div><div class="r-meta">Columbus, OH</div><div class="verified">✔ Verified Claimer</div></div>
+      <div class="review reveal"><div class="stars">★★★★★</div><p>"Didn't believe it until the code landed in my inbox. Everything was straightforward and honestly painless."</p><div class="r-name">Marcus T.</div><div class="r-meta">Atlanta, GA</div><div class="verified">✔ Verified Claimer</div></div>
+      <div class="review reveal"><div class="stars">★★★★★</div><p>"My favorite part is the digital delivery — no waiting around. I've already told two friends about this."</p><div class="r-name">Emily R.</div><div class="r-meta">Denver, CO</div><div class="verified">✔ Verified Claimer</div></div>
+      <div class="review reveal"><div class="stars">★★★★★</div><p>"Clear instructions, quick deals, and a real reward at the end. Exactly what was promised on the page."</p><div class="r-name">Daniel W.</div><div class="r-meta">Phoenix, AZ</div><div class="verified">✔ Verified Claimer</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">✦ Got Questions? ✦</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>How do I get the gift card?</summary><p>Pick your favorite brand, click the "Claim Now" button, enter your email on the next page, then complete the required number of sponsor deals. Once done, your reward is delivered to your email.</p></details>
+      <details><summary>Is it really free?</summary><p>Yes — you never pay us anything. You simply complete promotional deals from our sponsors, and the reward is provided through the reward program.</p></details>
+      <details><summary>How long does it take?</summary><p>Most users complete the entire process in about 10–15 minutes, depending on the deals they choose.</p></details>
+      <details><summary>Who is eligible?</summary><p>This offer is available to residents of the <span class="js-country">USA</span> aged 18 and over. One claim per person.</p></details>
+      <details><summary>When will I receive my reward?</summary><p>Digital rewards are typically delivered by email within 24–48 hours after your completed deals are verified.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section>
+  <div class="container">
+    <div class="final reveal">
+      <h2>Ready To Claim Your <span class="grad js-amount">$750</span> <span class="grad js-brand">SHEIN</span> Gift Card?</h2>
+      <p style="color:var(--muted);margin-top:10px">Stock is limited — this offer expires in:</p>
+      <div class="countdown" style="justify-content:center;margin-top:18px">
+        <div class="cd-box"><div class="cd-num cd-d">00</div><div class="cd-sub">Days</div></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-box"><div class="cd-num cd-h">00</div><div class="cd-sub">Hours</div></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-box"><div class="cd-num cd-m">00</div><div class="cd-sub">Mins</div></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-box"><div class="cd-num cd-s">00</div><div class="cd-sub">Secs</div></div>
+      </div>
+      <a class="btn btn-big cta-link js-hero-cta" href="https://maittechsoftwareshop.com/">🎁 Claim My Gift Card Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-links"><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a><a href="#">Contact Us</a></div>
+  <p class="f-note">This is an independent promotional (affiliate) landing page. We are <strong>not affiliated with, endorsed by, or sponsored by any brand mentioned on this page</strong>. All trademarks and logos belong to their respective owners and are used for identification purposes only. Rewards are offered through third-party reward programs and require the completion of promotional sponsor deals. Must be 18+ and a resident of the <span class="js-country">USA</span>. Results may vary. © 2025 RewardHub. All rights reserved.</p>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta">
+  <div class="s-txt"><span class="js-amount">$750</span> <span class="js-brand">SHEIN</span><br><span style="color:var(--muted);font-weight:500;font-size:11px">Offer ends soon ⏳</span></div>
+  <a class="btn btn-big cta-link js-hero-cta" href="https://maittechsoftwareshop.com/">Claim Now 🎁</a>
+</div>
+
+<script>
+/* ================= ⚙️ EDIT YOUR SETTINGS HERE ================= */
+const CONFIG = {
+
+  featured: 0,          // 👇 shuru te kon brand dekhabe (index onujayi)
+  rotateSeconds: 2,     // 👇 koi second por por hero card change hobe
+  offerHours: 48,       // 👇 countdown koto ghonta por por reset hobe (48 = 2 din)
+
+  // 👉 domain = official full-color logo auto-load hobe
+  // 👉 nijer logo pic use korte chaile "logo:" field dao:
+  //    logo:"https://maittechsoftwareshop.com/amazon.png"
+  offers: [
+    { brand:"SHEIN",      domain:"shein.com",      amount:"$750",  url:"https://maittechsoftwareshop.com/", c1:"#f43f5e", c2:"#9f1239" },
+    { brand:"PAYPAL",     domain:"paypal.com",     amount:"$750",  url:"https://maittechsoftwareshop.com/", c1:"#3b82f6", c2:"#1e3a8a" },
+    { brand:"WALMART",    domain:"walmart.com",    amount:"$1000", url:"https://maittechsoftwareshop.com/", c1:"#22a7f0", c2:"#0b3d91" },
+    { brand:"AMAZON",     domain:"amazon.com",     amount:"$1000", url:"https://maittechsoftwareshop.com/", c1:"#f59e0b", c2:"#b45309" },
+    { brand:"TEMU",       domain:"temu.com",       amount:"$500",  url:"https://maittechsoftwareshop.com/", c1:"#ff7a1a", c2:"#cc4b00" },
+    { brand:"TARGET",     domain:"target.com",     amount:"$500",  url:"https://maittechsoftwareshop.com/", c1:"#ef4444", c2:"#991b1b" },
+    { brand:"GOOGLE PLAY",domain:"play.google.com",amount:"$100",  url:"https://maittechsoftwareshop.com/", c1:"#22c55e", c2:"#15803d" },
+    { brand:"APPLE",      domain:"apple.com",      amount:"$250",  url:"https://maittechsoftwareshop.com/", c1:"#94a3b8", c2:"#334155" },
+    // 👇 aro offer add korte chaile line copy kore boshao:
+    // { brand:"NETFLIX", domain:"netflix.com", amount:"$100", url:"https://maittechsoftwareshop.com/", c1:"#ef4444", c2:"#7f1d1d" },
+  ],
+
+  country: "USA",
+  claimsStart: 900
+};
+/* =============================================================== */
+
+// 🏅 Official logo loader (full-color) + fallback chain
+window.logoErr=function(img){
+  let chain=[]; try{chain=JSON.parse(img.dataset.chain);}catch(e){}
+  const i=(parseInt(img.dataset.i||'0',10))+1;
+  if(i<chain.length){img.dataset.i=i;img.src=chain[i];}
+  else{img.style.display='none';const fb=img.nextElementSibling;if(fb)fb.style.display='inline-block';}
+};
+function chainFor(o){ return o.logo ? [o.logo] : [
+  `https://logo.clearbit.com/${o.domain}`,
+  `https://www.google.com/s2/favicons?domain=${o.domain}&sz=128`,
+  `https://icons.duckduckgo.com/ip3/${o.domain}.ico`
+];}
+function logoHTML(o,lazy=false){
+  const c=chainFor(o);
+  const chainAttr=JSON.stringify(c).replace(/'/g,"&#39;");
+  return `<img src="${c[0]}" alt="${o.brand}" ${lazy?'loading="lazy"':''} data-chain='${chainAttr}' data-i="0" onerror="logoErr(this)">
+          <span class="logo-fb">${o.brand}</span>`;
+}
+
+let heroIdx=Math.min(CONFIG.featured,CONFIG.offers.length-1);
+let flipping=false, heroLoop=null;
+
+// Brand list (topbar + hero sub)
+const brandNames=CONFIG.offers.map(o=>o.brand);
+document.getElementById('brandList').textContent=brandNames.slice(0,4).join(' • ')+(brandNames.length>4?' + MORE':'');
+document.querySelectorAll('.js-brands').forEach(e=>e.textContent=brandNames.join(' • '));
+document.querySelectorAll('.js-country').forEach(e=>e.textContent=CONFIG.country);
+document.title=`Claim FREE Gift Cards — ${brandNames.slice(0,4).join(' • ')} & More`;
+
+// 🔄 Hero card content (official logo + amount + color + link)
+function setHeroContent(o){
+  const gc=document.getElementById('giftcard');
+  gc.style.background=`linear-gradient(135deg, ${o.c1}, ${o.c2})`;
+  document.getElementById('gcLogo').innerHTML=logoHTML(o);
+  gc.querySelector('.gc-amount').textContent=o.amount;
+  document.querySelectorAll('.js-brand').forEach(e=>e.textContent=o.brand);
+  document.querySelectorAll('.js-amount').forEach(e=>e.textContent=o.amount);
+  document.querySelectorAll('.js-hero-cta').forEach(a=>a.href=o.url);
+  document.querySelectorAll('.gc-dot').forEach((d,di)=>d.classList.toggle('active', di===heroIdx));
+}
+
+// 🔄 3D flip diye brand change (smoother easing)
+function showHero(i){
+  if(flipping) return;
+  flipping=true; heroIdx=i;
+  const gc=document.getElementById('giftcard');
+  gc.classList.add('flip');
+  setTimeout(()=>{
+    setHeroContent(CONFIG.offers[i]);
+    gc.classList.remove('flip');
+    setTimeout(()=>flipping=false,470);
+  },450);
+}
+
+// 🔄 dots (click = manual switch + timer reset)
+const dotsBox=document.getElementById('gcDots');
+CONFIG.offers.forEach((o,i)=>{
+  const b=document.createElement('button');
+  b.className='gc-dot'; b.setAttribute('aria-label',o.brand); b.title=o.brand;
+  b.addEventListener('click',()=>{ startHeroLoop(); showHero(i); });
+  dotsBox.appendChild(b);
+});
+
+function startHeroLoop(){
+  clearInterval(heroLoop);
+  if(CONFIG.offers.length>1){
+    heroLoop=setInterval(()=>showHero((heroIdx+1)%CONFIG.offers.length), CONFIG.rotateSeconds*1000);
+  }
+}
+setHeroContent(CONFIG.offers[heroIdx]);
+startHeroLoop();
+
+// ✨ Brand marquee (smooth infinite scroll)
+const mq=document.getElementById('brandMarquee');
+const mqSet=CONFIG.offers.map(o=>
+  `<div class="mq-item"><span class="logo-plate sm">${logoHTML(o)}</span><span class="mq-name">${o.brand}</span></div>`
+).join('');
+mq.innerHTML=mqSet+mqSet;
+
+// 🎁 Brand offer cards (official logo + scroll reveal)
+const grid=document.getElementById('offerGrid');
+CONFIG.offers.forEach(o=>{
+  const stock=80+Math.floor(Math.random()*12);
+  const card=document.createElement('div');
+  card.className='offer-card reveal';
+  card.innerHTML=`
+    <div class="oc-tag">🔥 HOT</div>
+    <div class="mini-gc" style="background:linear-gradient(135deg,${o.c1},${o.c2})">
+      <div class="mgc-shine"></div>
+      <div class="mgc-logo"><span class="logo-plate">${logoHTML(o,true)}</span></div>
+      <div class="mgc-amount">${o.amount}</div>
+    </div>
+    <div class="oc-brand">${o.brand} Gift Card</div>
+    <div class="oc-stock">🔥 <b>${stock}%</b> claimed today</div>
+    <a class="btn oc-btn cta-link" href="${o.url}">Claim Now</a>`;
+  grid.appendChild(card);
+});
+
+// ⬆️ Scroll reveal animation (blur-in)
+document.querySelectorAll('.offers,.steps,.benefits,.reviews').forEach(g=>{
+  [...g.children].forEach((c,i)=>c.style.transitionDelay=(i*90)+'ms');
+});
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      en.target.classList.add('visible');
+      setTimeout(()=>{en.target.style.transition='transform .3s,box-shadow .3s,border-color .3s,filter .3s';},1500);
+      io.unobserve(en.target);
+    }
+  });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// ⏳ Premium countdown — deadline browser e save thake (reload dileo chalte thakbe)
+function getDeadline(){
+  const dur=CONFIG.offerHours*3600000;
+  let dl=null;
+  try{dl=localStorage.getItem('offerDeadline');}catch(e){}
+  if(!dl||isNaN(+dl)||+dl<=Date.now()){
+    dl=String(Date.now()+dur);
+    try{localStorage.setItem('offerDeadline',dl);}catch(e){}
+  }
+  return +dl;
+}
+let deadline=getDeadline();
+const pad=n=>String(n).padStart(2,'0');
+function setUnit(cls,val){
+  document.querySelectorAll('.'+cls).forEach(e=>{
+    if(e.textContent!==val){
+      e.textContent=val;
+      e.classList.remove('tick'); void e.offsetWidth; e.classList.add('tick');
+    }
+  });
+}
+function tick(){
+  if(deadline<=Date.now()) deadline=getDeadline();
+  const d=Math.max(0,deadline-Date.now());
+  setUnit('cd-d',pad(Math.floor(d/86400000)));
+  setUnit('cd-h',pad(Math.floor(d%86400000/3600000)));
+  setUnit('cd-m',pad(Math.floor(d%3600000/60000)));
+  setUnit('cd-s',pad(Math.floor(d%60000/1000)));
+}
+tick(); setInterval(tick,1000);
+
+// Live claim counter
+let claims=CONFIG.claimsStart+Math.floor(Math.random()*120);
+const claimsEl=document.getElementById('claimCount');
+claimsEl.textContent=claims.toLocaleString();
+(function bumpClaims(){
+  claims+=1+Math.floor(Math.random()*3);
+  claimsEl.textContent=claims.toLocaleString();
+  setTimeout(bumpClaims, 3500+Math.random()*3000);
+})();
+
+// Live viewers
+const vEl=document.getElementById('liveViewers');
+let v=40+Math.floor(Math.random()*40); vEl.textContent=v;
+(function bumpV(){
+  v=Math.max(25,Math.min(120,v+Math.floor(Math.random()*9)-4));
+  vEl.textContent=v;
+  setTimeout(bumpV,3000+Math.random()*2500);
+})();
+
+// Progress bar animation
+setTimeout(()=>{document.querySelectorAll('.bar-fill').forEach(b=>b.style.width='87%');},400);
+
+// Confetti on CTA click
+const canvas=document.getElementById('confetti'), ctx=canvas.getContext('2d');
+function resize(){canvas.width=innerWidth;canvas.height=innerHeight;}
+resize(); addEventListener('resize',resize);
+let pieces=[], raf=null;
+function burst(){
+  const colors=['#8b5cf6','#ec4899','#fbbf24','#34d399','#60a5fa'];
+  for(let i=0;i<90;i++){
+    pieces.push({x:innerWidth/2+(Math.random()-.5)*300, y:innerHeight*0.3,
+      vx:(Math.random()-.5)*12, vy:Math.random()*-14, size:Math.random()*8+4,
+      color:colors[i%5], rot:Math.random()*6.28, vr:(Math.random()-.5)*.3, life:130});
+  }
+  if(!raf) loop();
+}
+function loop(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  pieces.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=0.35;p.rot+=p.vr;p.life--;});
+  pieces=pieces.filter(p=>p.life>0&&p.y<canvas.height+40);
+  pieces.forEach(p=>{ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot);
+    ctx.fillStyle=p.color;ctx.fillRect(-p.size/2,-p.size/2,p.size,p.size*0.6);ctx.restore();});
+  if(pieces.length){raf=requestAnimationFrame(loop);}
+  else{cancelAnimationFrame(raf);raf=null;ctx.clearRect(0,0,canvas.width,canvas.height);}
+}
+document.querySelectorAll('.cta-link').forEach(a=>a.addEventListener('click',burst));
+</script>
+</body>
+</html>
